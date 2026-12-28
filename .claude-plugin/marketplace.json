@@ -15,6 +15,16 @@
       "description": "Set a project design standard, plan and build interfaces, then review the result."
     },
     {
+      "name": "code-intent",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asabla/code-intent.git",
+        "path": "plugins/code-intent",
+        "ref": "v0.1.0"
+      },
+      "description": "Review code readability, refactor without changing behavior, and configure project checks."
+    },
+    {
       "name": "relay",
       "source": {
         "source": "url",

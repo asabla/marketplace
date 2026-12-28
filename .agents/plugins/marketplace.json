@@ -19,6 +19,20 @@
       "category": "Productivity"
     },
     {
+      "name": "code-intent",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asabla/code-intent.git",
+        "path": "plugins/code-intent",
+        "ref": "v0.1.0"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "relay",
       "source": {
         "source": "url",
