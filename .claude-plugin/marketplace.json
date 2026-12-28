@@ -13,6 +13,15 @@
         "ref": "main"
       },
       "description": "Set a project design standard, plan and build interfaces, then review the result."
+    },
+    {
+      "name": "relay",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/asabla/relay.git",
+        "ref": "plugin"
+      },
+      "description": "Map a system and export editable Relay projects, SVGs and interactive offline HTML."
     }
   ],
   "description": "Skills and plugins maintained by asabla."
