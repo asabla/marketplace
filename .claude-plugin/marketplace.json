@@ -1,0 +1,19 @@
+{
+  "name": "asabla",
+  "owner": {
+    "name": "asabla"
+  },
+  "plugins": [
+    {
+      "name": "baseline",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asabla/baseline.git",
+        "path": "plugins/baseline",
+        "ref": "main"
+      },
+      "description": "Set a project design standard, plan and build interfaces, then review the result."
+    }
+  ],
+  "description": "Skills and plugins maintained by asabla."
+}

@@ -1,0 +1,27 @@
+name: Validate marketplace
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install plugin clients
+        run: npm install --global @openai/codex@0.180.0 @anthropic-ai/claude-code@2.1.358
+      - name: Check both catalogues and install each plugin
+        run: node scripts/validate.mjs

@@ -1,0 +1,22 @@
+{
+  "name": "asabla",
+  "interface": {
+    "displayName": "asabla"
+  },
+  "plugins": [
+    {
+      "name": "baseline",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asabla/baseline.git",
+        "path": "plugins/baseline",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
